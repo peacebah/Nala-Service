@@ -1,0 +1,244 @@
+
+/* ==========================================
+   NALA SERVICE - REGISTER PAGE
+========================================== */
+
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 45px 20px;
+  background: #f5f7fa;
+  color: #102a43;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+.register-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* REGISTER CARD */
+
+.register-card {
+  width: 100%;
+  max-width: 650px;
+  padding: 38px 42px;
+  background: #ffffff;
+  border: 1px solid #e8edf1;
+  border-radius: 14px;
+  box-shadow: 0 12px 35px rgba(16, 42, 67, 0.07);
+}
+
+/* HEADING */
+
+.register-heading {
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.register-eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #16a36a;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.register-heading h1 {
+  margin: 0 0 10px;
+  color: #102a43;
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+}
+
+.register-heading p {
+  max-width: 440px;
+  margin: 0 auto;
+  color: #718096;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* ALERTS */
+
+.register-alert {
+  margin-bottom: 18px;
+  padding: 12px 14px;
+  border-radius: 7px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.register-alert-error {
+  color: #b42318;
+  background: #fff0ef;
+  border: 1px solid #f5ceca;
+}
+
+.register-alert-success {
+  color: #126b45;
+  background: #e9f8f0;
+  border: 1px solid #c7ecd8;
+}
+
+/* FORM */
+
+.register-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px 18px;
+}
+
+.register-form-group {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 8px;
+}
+
+.register-form-group label {
+  color: #263f55;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.register-form-group input,
+.register-form-group select {
+  width: 100%;
+  height: 46px;
+  padding: 0 13px;
+  color: #102a43;
+  background: #ffffff;
+  border: 1px solid #dce4eb;
+  border-radius: 7px;
+  outline: none;
+  font-family: inherit;
+  font-size: 13px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.register-form-group input::placeholder {
+  color: #a0acb8;
+}
+
+.register-form-group input:focus,
+.register-form-group select:focus {
+  border-color: #16a36a;
+  box-shadow: 0 0 0 3px rgba(22, 163, 106, 0.1);
+}
+
+.register-form-group select {
+  cursor: pointer;
+}
+
+.register-form-group small {
+  color: #8795a3;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* SUBMIT BUTTON */
+
+.register-submit-button {
+  grid-column: 1 / -1;
+  width: 100%;
+  min-height: 48px;
+  margin-top: 5px;
+  color: #ffffff;
+  background: #16a36a;
+  border: none;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.register-submit-button:hover:not(:disabled) {
+  background: #128653;
+  transform: translateY(-1px);
+}
+
+.register-submit-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* LOGIN LINK */
+
+.register-login-link {
+  margin-top: 23px;
+  color: #718096;
+  font-size: 13px;
+  text-align: center;
+}
+
+.register-login-link a {
+  color: #16a36a;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.register-login-link a:hover {
+  text-decoration: underline;
+}
+
+/* TERMS */
+
+.register-terms {
+  margin: 17px 0 0;
+  padding-top: 15px;
+  color: #8795a3;
+  border-top: 1px solid #edf1f4;
+  font-size: 11px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* TABLET */
+
+@media (max-width: 600px) {
+  .register-page {
+    padding: 30px 16px;
+  }
+
+  .register-card {
+    padding: 30px 24px;
+  }
+
+  .register-heading h1 {
+    font-size: 27px;
+  }
+
+  .register-form {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .register-submit-button {
+    grid-column: auto;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+  .register-card {
+    padding: 25px 18px;
+  }
+
+  .register-heading h1 {
+    font-size: 24px;
+  }
+
+  .register-form-group input,
+  .register-form-group select {
+    height: 44px;
+  }
+}

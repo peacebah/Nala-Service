@@ -1,0 +1,273 @@
+
+/* ==========================================
+   NALA SERVICE - LOGIN PAGE
+========================================== */
+
+.login-page {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  color: #102a43;
+  background: #ffffff;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+/* MAIN AREA */
+
+.login-main {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 55px 20px;
+  background: #ffffff;
+}
+
+/* LOGIN CARD */
+
+.login-card {
+  width: 100%;
+  max-width: 460px;
+  padding: 42px;
+  background: #ffffff;
+  border: 1px solid #e8edf1;
+  border-radius: 14px;
+  box-shadow: 0 12px 35px rgba(16, 42, 67, 0.07);
+}
+
+/* CARD HEADING */
+
+.login-card-heading {
+  margin-bottom: 28px;
+}
+
+.login-card-heading span {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #16a36a;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.login-card-heading h1 {
+  margin: 0 0 10px;
+  color: #102a43;
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.login-card-heading p {
+  margin: 0;
+  color: #718096;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* ALERT MESSAGES */
+
+.login-alert {
+  margin-bottom: 20px;
+  padding: 12px 14px;
+  border-radius: 7px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.login-alert.success {
+  color: #126b45;
+  background: #e9f8f0;
+  border: 1px solid #c7ecd8;
+}
+
+.login-alert.error {
+  color: #b42318;
+  background: #fff0ef;
+  border: 1px solid #f5ceca;
+}
+
+/* FORM */
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.login-form label {
+  margin-top: 8px;
+  color: #263f55;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.login-form input {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  color: #102a43;
+  background: #ffffff;
+  border: 1px solid #dce4eb;
+  border-radius: 7px;
+  outline: none;
+  font-size: 14px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.login-form input::placeholder {
+  color: #a0acb8;
+}
+
+.login-form input:focus {
+  border-color: #16a36a;
+  box-shadow: 0 0 0 3px rgba(22, 163, 106, 0.1);
+}
+
+/* PASSWORD FIELD */
+
+.login-password-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.login-password-wrapper input {
+  padding-right: 65px;
+}
+
+.login-password-toggle {
+  position: absolute;
+  top: 50%;
+  right: 13px;
+  transform: translateY(-50%);
+  padding: 5px;
+  color: #16a36a;
+  background: transparent;
+  border: none;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.login-password-toggle:hover {
+  color: #102a43;
+}
+
+/* SIGN IN BUTTON */
+
+.login-submit-btn {
+  width: 100%;
+  min-height: 49px;
+  margin-top: 17px;
+  color: #ffffff;
+  background: #16a36a;
+  border: none;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.login-submit-btn:hover:not(:disabled) {
+  background: #128653;
+  transform: translateY(-1px);
+}
+
+.login-submit-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* REGISTER LINK */
+
+.login-register-link {
+  margin-top: 25px;
+  text-align: center;
+}
+
+.login-register-link p {
+  margin: 0;
+  color: #718096;
+  font-size: 13px;
+}
+
+.login-register-link a {
+  color: #16a36a;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.login-register-link a:hover {
+  text-decoration: underline;
+}
+
+/* BACK HOME */
+
+.login-home-link {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid #edf1f4;
+  text-align: center;
+}
+
+.login-home-link a {
+  color: #718096;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login-home-link a:hover {
+  color: #16a36a;
+}
+
+/* LOGIN FOOTER */
+
+.login-footer {
+  width: 100%;
+  padding: 17px 20px;
+  background: #ffffff;
+  border-top: 1px solid #edf1f4;
+  text-align: center;
+}
+
+.login-footer p {
+  margin: 0;
+  color: #8795a3;
+  font-size: 12px;
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 600px) {
+  .login-main {
+    padding: 35px 16px;
+  }
+
+  .login-card {
+    padding: 32px 25px;
+  }
+
+  .login-card-heading h1 {
+    font-size: 28px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+  .login-card {
+    padding: 27px 19px;
+  }
+
+  .login-card-heading h1 {
+    font-size: 25px;
+  }
+
+  .login-form input {
+    height: 45px;
+  }
+}

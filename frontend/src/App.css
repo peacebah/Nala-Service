@@ -1,0 +1,212 @@
+
+/* ========================================
+   NALA SERVICE - GLOBAL APP STYLES
+======================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+:root {
+  --nala-navy: #102a43;
+  --nala-green: #16a36a;
+  --nala-light-green: #39c58a;
+  --nala-white: #ffffff;
+  --nala-background: #f5f7fa;
+  --nala-text: #243b53;
+  --nala-muted: #627d98;
+  --nala-border: #d9e2ec;
+  --nala-danger: #dc3545;
+  --nala-warning: #f0ad4e;
+  --nala-success: #198754;
+  --nala-shadow: 0 4px 18px rgba(16, 42, 67, 0.08);
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: var(--nala-white);
+  color: var(--nala-text);
+  line-height: 1.6;
+  min-width: 320px;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+/* Reusable container */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Reusable buttons */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 7px;
+  background: var(--nala-green);
+  color: var(--nala-white);
+  font-weight: 600;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: #128557;
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  border: 1px solid var(--nala-navy);
+  border-radius: 7px;
+  background: transparent;
+  color: var(--nala-navy);
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background: var(--nala-navy);
+  color: var(--nala-white);
+}
+
+/* Forms */
+.form-control {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--nala-border);
+  border-radius: 7px;
+  background: var(--nala-white);
+  color: var(--nala-text);
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-control:focus {
+  border-color: var(--nala-green);
+  box-shadow: 0 0 0 3px rgba(22, 163, 106, 0.12);
+}
+
+label {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--nala-navy);
+  font-weight: 600;
+}
+
+/* Alerts */
+.alert {
+  padding: 13px 16px;
+  margin-bottom: 18px;
+  border-radius: 7px;
+  font-size: 14px;
+}
+
+.alert-success {
+  background: #e8f7ef;
+  color: #146c43;
+  border: 1px solid #b7e4c7;
+}
+
+.alert-danger {
+  background: #fcebec;
+  color: #b02a37;
+  border: 1px solid #f5c2c7;
+}
+
+.alert-warning {
+  background: #fff7e6;
+  color: #856404;
+  border: 1px solid #ffe69c;
+}
+
+/* Loading */
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+  color: var(--nala-muted);
+  font-weight: 600;
+}
+
+/* Empty states */
+.empty-state {
+  padding: 35px 20px;
+  text-align: center;
+  color: var(--nala-muted);
+  background: var(--nala-background);
+  border-radius: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    width: 92%;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    padding: 11px 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+  }
+
+  .container {
+    width: 94%;
+  }
+}

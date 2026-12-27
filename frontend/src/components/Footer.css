@@ -1,0 +1,160 @@
+
+/* ==========================================
+   NALA SERVICE - COMPACT FOOTER
+========================================== */
+
+.nala-footer {
+  width: 100%;
+  background: #102a43;
+  color: #ffffff;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+.footer-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 32px 6% 25px;
+  display: grid;
+  grid-template-columns: 1.5fr 0.8fr 1.2fr;
+  gap: 40px;
+}
+
+/* BRAND */
+
+.footer-logo {
+  display: inline-block;
+  color: #ffffff;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-decoration: none;
+  margin-bottom: 10px;
+}
+
+.footer-logo span {
+  color: #39c58a;
+}
+
+.footer-brand p {
+  max-width: 300px;
+  color: #c4d0da;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* HEADINGS */
+
+.footer-links h3,
+.footer-contact h3 {
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.footer-links h3::after,
+.footer-contact h3::after {
+  content: "";
+  display: block;
+  width: 30px;
+  height: 2px;
+  margin-top: 7px;
+  background: #16a36a;
+  border-radius: 5px;
+}
+
+/* QUICK LINKS */
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-links a {
+  color: #c4d0da;
+  font-size: 12px;
+  text-decoration: none;
+  margin-bottom: 8px;
+  transition: color 0.25s ease;
+}
+
+.footer-links a:hover {
+  color: #39c58a;
+}
+
+/* MISSION */
+
+.footer-contact p {
+  max-width: 300px;
+  color: #c4d0da;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* BOTTOM BAR */
+
+.footer-bottom {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 14px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.footer-bottom p,
+.footer-bottom span {
+  color: #aebdca;
+  font-size: 11px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* TABLET */
+
+@media (max-width: 850px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding: 30px 5% 25px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 28px 25px 22px;
+  }
+
+  .footer-brand {
+    grid-column: auto;
+  }
+
+  .footer-logo {
+    font-size: 19px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    padding: 14px 25px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+.nala-footer a:focus-visible {
+  outline: 2px solid #39c58a;
+  outline-offset: 4px;
+}
